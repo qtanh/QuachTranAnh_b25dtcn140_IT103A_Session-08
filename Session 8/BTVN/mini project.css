@@ -1,0 +1,251 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: #FDE68A;
+    text-align: center;
+    color: #78350F;
+    height: 110px;
+    position: relative;
+    z-index: 10;
+}
+#slogan{
+    position: relative;
+    top: 30px;
+}
+#nav{
+    background-color: #FED7AA;
+    height: 44px;
+    position: relative;
+    top: 50px;
+}
+a{
+    color: #982c01;
+    text-decoration: none;
+    margin: 12px;
+    position: relative;
+    top: 10px;
+    font-weight: bolder;
+    border: 1px solid #FED7AA;
+    height: 12px;
+}
+img{
+    position: relative;
+    top: 45px;
+    width: 100%;
+}
+h1{
+    position: relative;
+    top: 20px;
+    font-size: 36px;
+}
+.desc{
+    position: absolute;
+    border: 1px solid #F0F5F8;
+    background-color: #F0F5F8;
+    border-radius: 10px;
+    width: 450px;
+    height: 145px;
+    right: 40px;
+    bottom: 0;
+}
+.image{
+    position: relative;
+}
+#decs2{
+    position: relative;
+    top: 20px;
+    font-size: 20px;
+    color: black;
+}
+#decs1{
+    position: relative;
+    top: 10px;
+    color: black;
+    font-size: 30px;
+}
+.main1{
+    position: relative;
+    top: 20px;
+    text-align: center;
+    color: #78350F;
+    background-color: #FFF7ED;
+    height: 525px;
+}
+#show{
+    position: relative;
+    top: 30px;
+    font-size: 36px;
+}
+.main2{
+    position: relative;
+    top: 36px;
+}
+.docs{
+    border: 1px solid white;
+    background-color: white;
+    border-radius: 25px;
+    width: 336px;
+    display: inline-block;
+    text-align: center;
+    margin: 8px;
+    height: 95px;
+}
+#name{
+    position: relative;
+    top: 12px;
+}
+#describtion{
+    position: relative;
+    top: 10px;
+}
+#show2{
+    position: relative;
+    top: 95px;
+    font-size: 36px;
+}
+.promis li{
+    position: relative;
+    top: 145px;
+    font-size: 25px;
+}
+.promis li::before{
+    content: "✓";
+}
+#mainfoot{
+    background-color: #78350F;
+    color: white;
+    height: 85px;
+    position: absolute;
+    top: 1095px;
+    text-align: center;
+    width: 100%;
+}
+#ftr{
+    position: relative;
+    top: 23px;
+    font-size: 20px;
+}
+body{
+
+    font-family: Poppins;
+}
+.docs:hover{
+    transform: translateY(-12px);
+    transition: all 0.25s linear;
+}
+#nav a:hover{
+    cursor: pointer;
+    border: 1px solid #C2410C;
+    background-color: #C2410C;
+    color: white;
+    border-radius: 12px;
+    padding: 12px;
+    transition: all 0.25s linear;
+}
+.abt{
+    background-color: #FFF7ED;
+    position: relative;
+    top: 40px;
+    height: 495px;
+    text-align: center;
+    font-size: 25px;
+}
+h2{
+    color: #982c01;
+    font-size: 36px;
+}
+#about1{
+    position: relative;
+    top: 40px;
+}
+#crib{
+    position: relative;
+    top: 55px;
+}
+#about2{
+    position: relative;
+    top: 125px;
+}
+.abt li{
+    position: relative;
+    top: 205px;
+}
+.value{
+    background-color: #FFFBEB;
+    position: relative;
+    top: 40px;
+    text-align: center;
+    height: 145px;
+}
+#slog{
+    position: relative;
+    top: 25px;
+    font-size: 25px;
+}
+#abtfoot{
+    background-color: #78350F;
+    color: white;
+    height: 85px;
+    position: absolute;
+    top: 1225px;
+    text-align: center;
+    width: 100%;
+}
+.desc3{
+    position: absolute;
+    border: 1px solid #F0F5F8;
+    background-color: #F0F5F8;
+    border-radius: 10px;
+    width: 450px;
+    height: 145px;
+    left: 40px;
+    bottom: 0;
+}
+.docimg{
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    position: relative;
+    top: 12px;
+}
+.doctors{
+    border: 1px solid white;
+    background-color: white;
+    border-radius: 25px;
+    width: 250px;
+    display: inline-block;
+    text-align: center;
+    margin: 8px;
+    height: 275px;
+    position: relative;
+    left: 355px;
+    top: 175px;
+}
+.ourdoctors{
+    background-color: #FFF7ED;
+    height: 725px;
+}
+.docname{
+    color: #78350F;
+    font-weight: bolder;
+}
+.field{
+    color: #78350F;
+}
+.meet{
+    position: relative;
+    top: 125px;
+    text-align: center;
+}
+#doctorsfoot{
+    background-color: #78350F;
+    color: white;
+    height: 85px;
+    position: absolute;
+    top: 700px;
+    text-align: center;
+    width: 100%;
+}
